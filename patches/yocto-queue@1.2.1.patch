@@ -1,0 +1,17 @@
+diff --git a/index.js b/index.js
+index fb645592b5e17d1b8f876a747757d5686e011d04..37e33ee834b21f45266b81ad8706cd15b9bd9759 100644
+--- a/index.js
++++ b/index.js
+@@ -12,6 +12,12 @@ class Node {
+ 	}
+ }
+ 
++export class QueueItem {
++	constructor(value) {
++		this.value = value;
++	}
++}
++
+ export default class Queue {
+ 	#head;
+ 	#tail;
